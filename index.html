@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>app</title>
+	<link rel="stylesheet" type="text/css" href="css/index.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+ <div id="container"> 	<!--This is for the background colour -->
+	<div id="page">	    <!-- This is for the login and signup page white box -->
+
+		<!-- login page coding start -->
+		<div id="login" class="animate__animated animate__flipInY">	<!-- This is for the login page -->
+
+			<h1 align="center">Login</h1>	<!-- This is for login heading -->
+
+			<form id="login_frm" autocomplete="off">
+
+				<input type="email" name="email" id="login_email" placeholder="Email Id" required ="required">
+
+				<small id="l_small_e"><i class="fas fa-exclamation-triangle"></i>  Email Id not registered...</small>
+
+				<input type="password" name="password" id="login_password" placeholder="Password" required ="required">
+
+				<small id="l_small_p"><i class="fas fa-exclamation-triangle"></i>  Wrong Password...</small>
+
+				<button type="submit" id="login_btn">Login</button>
+
+			</form>
+
+			<p>Don't have an account? <span id="signup_heading">Sign up</span></p> <!-- login last heading -->
+
+		</div>
+
+<!-- login page coding end -->
+
+<!-- signup page coding start -->
+		<div id="signup" class="animate__animated animate__flipInY">
+			
+			<h1 align="center">Sign up</h1>	<!-- This is for sign up heading -->
+
+			<form id="signup_frm" autocomplete="off">
+
+				<input type="text" name="username" id="username" placeholder="Name" required ="required">
+					
+				<input type="email" name="email" id="email" placeholder="Email Id" required ="required">
+
+				<small id="small"><i class="fas fa-exclamation-triangle"></i>  Email id alerady exist.</small>
+				<input type="number" name="number" id="phone" placeholder="Phone" required ="required">
+
+				<input type="password" name="password" id="password" placeholder="Password" required ="required" maxlength="10" minlength="8">
+
+				<i id="loader" class="fas fa-spinner fa-spin" ></i>
+
+				<i id="check" class="fas fa-check-circle" ></i>
+
+				<small id="password_line"><i class="fas fa-exclamation-triangle"></i>  Enter atleast eight digit password...</small>
+						<br>
+
+				<div id="password_box">
+
+
+					<div id="password_line_box">
+
+						
+
+						<div id="second">
+							
+						<small id="upper"><i class="fas fa-exclamation-triangle"></i>  Uppercase *</small>
+
+						<i id="u_loader" class="fas fa-spinner fa-spin" style="opacity: ;"></i>
+
+						<i id="u_check" class="fas fa-check-circle" style="opacity: ;"></i>
+						<br>
+
+						<small id="lower"><i class="fas fa-exclamation-triangle"></i>  Lowercase *</small>
+
+						<i id="l_loader" class="fas fa-spinner fa-spin" style="opacity: ;"></i>
+
+						<i id="l_check" class="fas fa-check-circle" style="opacity: ;"></i>
+						<br>
+
+
+						<small id="number"><i class="fas fa-exclamation-triangle"></i>  Number *</small>
+
+						<i id="n_loader" class="fas fa-spinner fa-spin" style="opacity: ;"></i>
+
+						<i id="n_check" class="fas fa-check-circle" style="opacity: ;"></i>
+						<br>
+
+
+						<small id="symbol"><i class="fas fa-exclamation-triangle"></i>  Special Character *</small>
+
+						<i id="s_loader" class="fas fa-spinner fa-spin" style="opacity: ;"></i>
+
+						<i id="s_check" class="fas fa-check-circle" style="opacity: ;"></i>
+						</div>
+
+					</div>
+
+				</div>
+
+				<button type="submit" id="signup_btn">Sign up</button>
+
+			</form>
+
+			<p>Already have an account? <span id="login_heading">Login</span></p> <!-- login last heading -->
+
+
+		</div>
+
+<!-- signup page coding end -->
+	</div>
+</div>
+
+<!-- script linking is start -->
+
+<script src="js/index.js"></script>
+<script src="js/login_signup.js"></script>
+<!-- script linking is end -->
+</body>
+</html>

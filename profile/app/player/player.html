@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>player</title>
+	<link rel="stylesheet" type="text/css" href="css/player.css">
+
+	<script src="http://stpamitkumar.000webhostapp.com/fa_fa_icon_5_pro/icon.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<link rel="stylesheet" href="path/to/fontawesome.min.css">
+
+	<script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+
+	<script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+
+
+
+</head>
+<body>
+
+<!-- this div box is the left box where the video will play -->
+	<div id="left">
+		<video  id="video_player">
+			<source id="video_src" src="">
+				
+			</source>
+		</video>
+
+		<div id="progress_box">
+			<div id="progress_bar">
+				
+			</div>
+		</div>
+
+		<div id="control">
+			 <div id="timing">
+			 	<p id="v_timing">00:00 / 00:00</p>
+			 </div>
+
+			 <div id="play_tools">
+			<i class="fas fa-angle-double-left" id="left_btn"></i>
+			<i class="fa-sharp-duotone fa-solid fa-circle-play" id="play_btn"></i>
+			<i class="fas fa-angle-double-right" id="right_btn"></i>
+			 </div>
+
+			 <div id="other_tools">
+			 	<div id="vol_box">
+			 		<input type="range" name="range" min="0" max="1" step="0.01" id="vol_control" style="display: none;">
+			 		<i class="fas fa-volume-up" id="volume"></i>
+			 	</div>
+
+			 	<!-- <i class="fas fa-cog" id="setting"></i> -->
+
+			 	<div id="speed_box">
+			 		<input type="range" name="range" min="0" max="2" step="0.25" id="speed_control" style="display: none;">
+			 		<i class="fas fa-tachometer-alt-fast" id="setting"></i>
+			 	</div>
+
+			 	<i class="fas fa-expand" id="full_screen"></i>
+			 </div>
+		</div>
+	</div>
+
+<!-- this is for the left side box where the playlist developed -->
+
+	<div id="right">
+		<div id="top">
+			<h3>Playlist</h3>
+			<input type="search" name="search" placeholder="Search Your Videos Here..." id="search">
+
+			<i class="fa-solid fa-circle-plus" id="open_video_box_btn"></i>		
+
+			<div id="add_video_box">
+				<h2>Add Videos</h2>
+				<form>
+				<input type="text" placeholder="Enter Your Video Name..." id="video_name">
+				<input type="text" placeholder="Enter Your Video Link..." id="video_link">
+				<button type="submit" id="add_video_btn">Add</button>
+				</form>
+			</div>
+
+
+		</div>
+
+		<div id="bottom">
+	<!-- 		<div id="main_video_box">
+				<p id="playlist_video_name">Video 1</p>
+				<button id="video_play_btn" type="button">Play</button><button id="video_delete_btn" type="button">Delete</button>
+				<button type="button" id="download_btn">Download</button>
+			</div> -->
+		</div>
+	</div>
+
+	<script src="js/player.js">
+		
+	</script>
+	
+</body>
+</html>
