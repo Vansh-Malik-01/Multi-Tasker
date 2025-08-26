@@ -8,7 +8,7 @@ Multi Tasker is your one-stop online destination for a seamless productivity exp
 
 ## Live Demo / Screenshot
 
-**Live Demo:** [Link to be provided]
+**Live Demo:** [Multi-Tasker](https://vansh-malik-01.github.io/Multi-Tasker/)
 
 ![Project Screenshot](./images/contact-adder.webp)
 
@@ -33,7 +33,7 @@ No special installation is required. Simply clone the repository to your local m
 
 1.  Clone the repo:
     ```bash
-    git clone https://github.com/your_username/your_repository.git
+    git clone https://github.com/Vansh-Malik-01/Multi-Tasker.git
     ```
 
 ## Usage
