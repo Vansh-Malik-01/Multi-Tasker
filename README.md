@@ -58,6 +58,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-Vansh Malik – [vansh.kumar90087@gmail.com](mailto:vansh.kumar90087@gmail.com)
+Vansh Malik – [vanshmalik.dev@gmail.com](mailto:vanshmalik.dev@gmail.com)
 
 LinkedIn: [https://www.linkedin.com/in/vansh-malik-coder](https://www.linkedin.com/in/vansh-malik-coder)
